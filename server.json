@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vestigee/family-records",
+  "title": "Vestigee Family Records",
+  "description": "Genealogy: record counts per surname from open archives, a blurred sample, surname origins.",
+  "websiteUrl": "https://www.vestigee.com",
+  "repository": {
+    "url": "https://github.com/joinfamilytree/vestigee-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.vestigee.com/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.vestigee.com/api/mcp"
+    }
+  ]
+}
