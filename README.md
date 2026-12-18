@@ -15,6 +15,7 @@
   <a href="https://registry.modelcontextprotocol.io/v0/servers/com.vestigee%2Ffamily-records/versions/latest"><img src="https://img.shields.io/badge/MCP_Registry-com.vestigee%2Ffamily--records-blue" alt="Official MCP Registry" /></a>
   <img src="https://img.shields.io/badge/API_key-none-brightgreen" alt="No API key" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT licence" /></a>
+  <a href="https://glama.ai/mcp/connectors/com.vestigee/family-records"><img src="https://glama.ai/mcp/connectors/com.vestigee/family-records/badges/score.svg" alt="Vestigee Family Records on Glama" /></a>
 </p>
 
 ```
@@ -162,6 +163,12 @@ The full records are on [vestigee.com](https://www.vestigee.com).
 
 30 tool calls a minute and 500 a day per IP address. The handshake (`initialize`, `tools/list`) is not
 counted.
+
+## Listed on
+
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/com.vestigee%2Ffamily-records/versions/latest)
+- [Glama](https://glama.ai/mcp/connectors/com.vestigee/family-records): browse the tools and their quality score
+- [mcpservers.org](https://mcpservers.org/servers/joinfamilytree/vestigee-mcp)
 
 ## About this repository
 
